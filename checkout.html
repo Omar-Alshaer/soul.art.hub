@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    
+    <!-- Primary Meta Tags -->
+    <title>Checkout - Complete Your Art Supplies Order | Soul Art Hub</title>
+    <meta name="title" content="Checkout - Complete Your Art Supplies Order | Soul Art Hub">
+    <meta name="description" content="Complete your art supplies order. Secure checkout for professional brushes, paints, canvas, tools, and paper. Fast delivery across Egypt.">
+    <meta name="keywords" content="checkout, art supplies order, art materials purchase, secure payment, art supplies delivery, Egypt, art brushes, art paints, canvas">
+    <meta name="author" content="Soul Art Hub">
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="language" content="English">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://soularthub.com/checkout.html">
+    <meta property="og:title" content="Checkout - Complete Your Art Supplies Order | Soul Art Hub">
+    <meta property="og:description" content="Complete your art supplies order. Secure checkout for professional art materials.">
+    <meta property="og:image" content="https://soularthub.com/assets/temp/soul-light.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:site_name" content="Soul Art Hub">
+    <meta property="og:locale" content="en_US">
+    
+    <!-- X (formerly Twitter) -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://soularthub.com/checkout.html">
+    <meta property="twitter:title" content="Checkout - Complete Your Art Supplies Order | Soul Art Hub">
+    <meta property="twitter:description" content="Complete your art supplies order. Secure checkout for professional art materials.">
+    <meta property="twitter:image" content="https://soularthub.com/assets/temp/soul-light.png">
+    
+    <!-- Additional Meta Tags -->
+    <meta name="theme-color" content="#B53324">
+    <meta name="msapplication-TileColor" content="#B53324">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="apple-mobile-web-app-title" content="Soul Art Hub">
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://soularthub.com/checkout.html">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="assets/temp/soul-light.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/temp/soul-light.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/temp/soul-light.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/temp/soul-light.png">
+    
+    <!-- Preconnect to external domains -->
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="css/fonts.css">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/checkout-styles.css">
+    <link rel="stylesheet" href="css/cart-styles.css">
+    <link rel="stylesheet" href="css/footer-styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <a href="index.html">
+                    <img src="assets/temp/soul-light.png" alt="Soul" class="logo-image light-logo">
+                    <img src="assets/temp/soul-dark.png" alt="Soul" class="logo-image dark-logo">
+                </a>
+                </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="shop.html" class="nav-link">Shop</a></li>
+                <li><a href="offers.html" class="nav-link">Offers</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="cart.html" class="nav-link cart-icon">
+                    <span class="cart-count">0</span>
+                    🛒
+                </a></li>
+            </ul>
+            <button class="theme-toggle" id="theme-toggle" data-theme="light">
+                <span class="icon sun-icon">☀️</span>
+                <span class="icon moon-icon">🌙</span>
+            </button>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Checkout Header -->
+    <section class="checkout-header">
+        <div class="container">
+            <h1 class="checkout-title">Complete Your Order</h1>
+            <p class="checkout-subtitle">One step away from your art supplies</p>
+        </div>
+    </section>
+
+    <!-- Checkout Content -->
+    <section class="checkout-content">
+        <div class="container">
+            <!-- Integrated Checkout Form -->
+            <div class="checkout-container">
+                <h2 class="checkout-main-title">Complete Your Order</h2>
+                
+                <div class="checkout-layout">
+                    <!-- Left Column - Customer Information -->
+                    <div class="customer-info-column">
+                        <h3>Customer Information</h3>
+                        <form id="checkout-form" class="checkout-form">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="customer-name">Full Name</label>
+                                    <input type="text" id="customer-name" name="name" required>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="customer-phone">Phone Number</label>
+                                    <input type="tel" id="customer-phone" name="phone" required>
+                                </div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="customer-email">Email Address</label>
+                                <input type="email" id="customer-email" name="email" required>
+                            </div>
+                            
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="customer-governorate">Governorate</label>
+                                    <select id="customer-governorate" name="governorate" required>
+                                        <option value="">Select Governorate</option>
+                                        <option value="Cairo">Cairo</option>
+                                        <option value="Giza">Giza</option>
+                                        <option value="Alexandria">Alexandria</option>
+                                        <option value="Dakahlia">Dakahlia</option>
+                                        <option value="Red Sea">Red Sea</option>
+                                        <option value="Beheira">Beheira</option>
+                                        <option value="Fayoum">Fayoum</option>
+                                        <option value="Gharbiya">Gharbiya</option>
+                                        <option value="Ismailia">Ismailia</option>
+                                        <option value="Menoufia">Menoufia</option>
+                                        <option value="Minya">Minya</option>
+                                        <option value="Qaliubiya">Qaliubiya</option>
+                                        <option value="New Valley">New Valley</option>
+                                        <option value="Suez">Suez</option>
+                                        <option value="Aswan">Aswan</option>
+                                        <option value="Assiut">Assiut</option>
+                                        <option value="Beni Suef">Beni Suef</option>
+                                        <option value="Port Said">Port Said</option>
+                                        <option value="Damietta">Damietta</option>
+                                        <option value="Sharkia">Sharkia</option>
+                                        <option value="Sohag">Sohag</option>
+                                        <option value="Qena">Qena</option>
+                                        <option value="Kafr Al sheikh">Kafr Al sheikh</option>
+                                        <option value="Matrouh">Matrouh</option>
+                                        <option value="Luxor">Luxor</option>
+                                        <option value="North Sinai">North Sinai</option>
+                                        <option value="South Sinai">South Sinai</option>
+                                    </select>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="customer-address">Detailed Address</label>
+                                    <textarea id="customer-address" name="address" rows="3" required placeholder="Street, Building, Apartment, Landmark..."></textarea>
+                                </div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="customer-notes">Additional Notes</label>
+                                <textarea id="customer-notes" name="notes" rows="2" placeholder="Any special instructions or requests..."></textarea>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="promo-code">Promo Code</label>
+                                <div class="promo-code-input">
+                                    <input type="text" id="promo-code" name="promo-code" placeholder="Enter promo code">
+                                    <button type="button" id="apply-promo" class="btn btn-secondary">Apply</button>
+                                </div>
+                                <div id="promo-message" class="promo-message"></div>
+                            </div>
+                            
+                            <!-- Hidden fields for order details -->
+                            <input type="hidden" id="order-items" name="order-items">
+                            <input type="hidden" id="order-subtotal" name="order-subtotal">
+                            <input type="hidden" id="order-shipping" name="order-shipping">
+                            <input type="hidden" id="order-discount" name="order-discount">
+                            <input type="hidden" id="order-total" name="order-total">
+                            <input type="hidden" id="order-receipt-number" name="order-receipt-number">
+                            
+                            <!-- Additional hidden fields for promo code details -->
+                            <input type="hidden" id="promo-code-applied" name="promo-code-applied">
+                            <input type="hidden" id="promo-discount-percentage" name="promo-discount-percentage">
+                            <input type="hidden" id="promo-max-discount" name="promo-max-discount">
+                            <input type="hidden" id="promo-description" name="promo-description">
+                        </form>
+                    </div>
+                    
+                    <!-- Right Column - Cart Items Only -->
+                    <div class="cart-items-column">
+                        <h3>Cart Items</h3>
+                        <div id="checkout-items" class="checkout-items">
+                            <!-- Items will be populated from cart -->
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Bottom Section - Order Summary & Actions (Centered) -->
+                <div class="order-summary-bottom">
+                    <div class="order-summary-container">
+                        <h3>Order Summary</h3>
+                        <div class="checkout-totals">
+                            <div class="total-item">
+                                <span>Subtotal:</span>
+                                <span id="checkout-subtotal">EGP 0</span>
+                            </div>
+                            <div class="total-item">
+                                <span>Shipping:</span>
+                                <span id="checkout-shipping">EGP 0</span>
+                            </div>
+                            <div id="checkout-discount-container" class="total-item discount" style="display: none;">
+                                <span>Discount:</span>
+                                <span id="checkout-discount">-EGP 0</span>
+                            </div>
+                            <div class="total-item grand-total">
+                                <span>Total:</span>
+                                <span id="checkout-total">EGP 0</span>
+                            </div>
+                        </div>
+                        
+                        <!-- Action Buttons -->
+                        <div class="checkout-actions">
+                            <button type="submit" form="checkout-form" class="btn btn-primary submit-order-btn">
+                                <span class="btn-text">Confirm Order</span>
+                                <span class="btn-loading hidden">Processing...</span>
+                            </button>
+                            <a href="cart.html" class="btn btn-secondary">Back to Cart</a>
+                            
+                            <!-- Form Message Display -->
+                            <div class="form-message" style="display: none;"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="js/image-optimization.js"></script>
+    <script src="js/script.js"></script>
+    <script src="js/cart-common.js"></script>
+    <script src="js/products-image-loader.js"></script>
+    <script src="js/checkout-script.js"></script>
+    <script src="js/forms-handler.js"></script>
+    <script src="js/footer-loader.js"></script>
+    
+    
+<!-- Footer Section -->
+<div id="footer-placeholder"></div>
+</body>
+</html>

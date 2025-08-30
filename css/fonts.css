@@ -1,0 +1,60 @@
+/* Fonts Configuration for Soul Art Hub */
+/* Playfair Display - Main Font */
+@font-face {
+    font-family: 'Playfair Display';
+    src: url('../assets/font/PlayfairDisplay-Regular.ttf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Playfair Display';
+    src: url('../assets/font/PlayfairDisplay-Bold.ttf') format('truetype');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Playfair Display';
+    src: url('../assets/font/PlayfairDisplay-Italic.ttf') format('truetype');
+    font-weight: 400;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Playfair Display';
+    src: url('../assets/font/PlayfairDisplay-BoldItalic.ttf') format('truetype');
+    font-weight: 700;
+    font-style: italic;
+    font-display: swap;
+}
+
+/* Dancing Script - Decorative Font */
+@font-face {
+    font-family: 'Dancing Script';
+    src: url('../assets/font/DancingScript-Regular.ttf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Dancing Script';
+    src: url('../assets/font/DancingScript-Bold.ttf') format('truetype');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+/* Fallback Fonts */
+.font-playfair { font-family: 'Playfair Display', Georgia, serif; }
+.font-dancing { font-family: 'Dancing Script', cursive, serif; }
+
+/* Font Loading Optimization */
+.fonts-loaded { font-display: swap; }
+
+/* Preload Critical Fonts */
+.font-preload { font-display: block; }

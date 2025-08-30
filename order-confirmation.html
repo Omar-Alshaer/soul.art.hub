@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    
+    <!-- Primary Meta Tags -->
+    <title>Order Confirmed - Thank You for Your Purchase | Soul Art Hub</title>
+    <meta name="title" content="Order Confirmed - Thank You for Your Purchase | Soul Art Hub">
+    <meta name="description" content="Your order has been confirmed! Thank you for choosing Soul Art Hub. We're excited to fulfill your creative needs with premium art supplies.">
+    <meta name="keywords" content="order confirmation, order confirmed, art supplies order, thank you, purchase confirmation, art materials order, Egypt art supplies">
+    <meta name="author" content="Soul Art Hub">
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="language" content="English">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://soularthub.com/order-confirmation.html">
+    <meta property="og:title" content="Order Confirmed - Thank You for Your Purchase | Soul Art Hub">
+    <meta property="og:description" content="Your order has been confirmed! Thank you for choosing Soul Art Hub.">
+    <meta property="og:image" content="https://soularthub.com/assets/temp/soul-light.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:site_name" content="Soul Art Hub">
+    <meta property="og:locale" content="en_US">
+    
+    <!-- X (formerly Twitter) -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://soularthub.com/order-confirmation.html">
+    <meta property="twitter:title" content="Order Confirmed - Thank You for Your Purchase | Soul Art Hub">
+    <meta property="twitter:description" content="Your order has been confirmed! Thank you for choosing Soul Art Hub.">
+    <meta property="twitter:image" content="https://soularthub.com/assets/temp/soul-light.png">
+    
+    <!-- Additional Meta Tags -->
+    <meta name="theme-color" content="#B53324">
+    <meta name="msapplication-TileColor" content="#B53324">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="apple-mobile-web-app-title" content="Soul Art Hub">
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://soularthub.com/order-confirmation.html">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="assets/temp/soul-light.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/temp/soul-light.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/temp/soul-light.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/temp/soul-light.png">
+    
+    <!-- Preconnect to external domains -->
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="css/fonts.css">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/confirmation-styles.css">
+    <link rel="stylesheet" href="css/cart-styles.css">
+    <link rel="stylesheet" href="css/footer-styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <a href="index.html">
+                    <img src="assets/temp/soul-light.png" alt="Soul" class="logo-image light-logo">
+                    <img src="assets/temp/soul-dark.png" alt="Soul" class="logo-image dark-logo">
+                </a>
+                </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="shop.html" class="nav-link">Shop</a></li>
+                <li><a href="offers.html" class="nav-link">Offers</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="cart.html" class="nav-link cart-icon">
+                    <span class="cart-count">0</span>
+                    🛒
+                </a></li>
+            </ul>
+            <button class="theme-toggle" id="theme-toggle" data-theme="light">
+                <span class="icon sun-icon">☀️</span>
+                <span class="icon moon-icon">🌙</span>
+            </button>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Confirmation Header -->
+    <section class="confirmation-header">
+        <div class="container">
+            <div class="success-icon">✅</div>
+            <h1 class="confirmation-title">Order Confirmed!</h1>
+            <p class="confirmation-subtitle">Thank you for your order. We're excited to fulfill your creative needs!</p>
+        </div>
+    </section>
+
+    <!-- Order Details -->
+    <section class="order-details">
+        <div class="container">
+            <div class="order-receipt">
+                <div class="receipt-header">
+                    <h2>Order Receipt</h2>
+                    <div class="order-id" id="order-id">Soul-000000</div>
+                </div>
+                
+                <div class="receipt-content">
+                    <div class="customer-info">
+                        <h3>Customer Information</h3>
+                        <div class="info-grid">
+                            <div class="info-item">
+                                <span class="label">Name:</span>
+                                <span class="value" id="customer-name">-</span>
+                            </div>
+                            <div class="info-item">
+                                <span class="label">Phone:</span>
+                                <span class="value" id="customer-phone">-</span>
+                            </div>
+                            <div class="info-item">
+                                <span class="label">Email:</span>
+                                <span class="value" id="customer-email">-</span>
+                            </div>
+                            <div class="info-item">
+                                <span class="label">Governorate:</span>
+                                <span class="value" id="customer-governorate">-</span>
+                            </div>
+                            <div class="info-item">
+                                <span class="label">Address:</span>
+                                <span class="value" id="customer-address">-</span>
+                            </div>
+                            <div class="info-item" id="notes-item" style="display: none;">
+                                <span class="label">Notes:</span>
+                                <span class="value" id="customer-notes">-</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="order-items">
+                        <h3>Order Items</h3>
+                        <div id="order-items-list" class="items-list">
+                            <!-- Order items will be populated -->
+                        </div>
+                    </div>
+                    
+                    <div class="order-summary">
+                        <h3>Order Summary</h3>
+                        <div class="summary-grid">
+                            <div class="summary-item">
+                                <span class="label">Subtotal:</span>
+                                <span class="value" id="summary-subtotal">EGP 0</span>
+                            </div>
+                            <div class="summary-item">
+                                <span class="label">Shipping (to <span id="summary-governorate">-</span>):</span>
+                                <span class="value" id="summary-shipping">EGP 0</span>
+                            </div>
+                            <div class="summary-item" id="summary-discount" style="display: none;">
+                                <span class="label">Discount:</span>
+                                <span class="value" id="summary-discount-value">-EGP 0</span>
+                            </div>
+                            <div class="summary-item" id="summary-promo-description" style="display: none;">
+                                <span class="label">Promo Code:</span>
+                                <span class="value" id="summary-promo-description-value">-</span>
+                            </div>
+                            <div class="summary-item total">
+                                <span class="label">Total:</span>
+                                <span class="value" id="summary-total">EGP 0</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="order-meta">
+                        <div class="meta-item">
+                            <span class="label">Order Date:</span>
+                            <span class="value" id="order-date">-</span>
+                        </div>
+                        <div class="meta-item">
+                            <span class="label">Status:</span>
+                            <span class="value status-pending">Pending Confirmation</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Print Receipt Section -->
+                    <div class="print-receipt-section">
+                        <h3>Print Receipt</h3>
+                        <p>Click the buttons below to print or save your receipt as a PDF/image.</p>
+                        <div class="receipt-actions">
+                            <button id="print-receipt" class="btn btn-primary print-btn">
+                                <span class="btn-text">🖨️ Print Receipt</span>
+                                <span class="btn-loading hidden">Printing...</span>
+                            </button>
+                            <button id="save-as-image" class="btn btn-secondary save-image-btn">
+                                <span class="btn-text">📸 Save as Image</span>
+                                <span class="btn-loading hidden">Generating Image...</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Order Confirmation Info -->
+    <section class="order-confirmation-info">
+        <div class="container">
+            <div class="confirmation-content">
+                <div class="confirmation-icon">🎉</div>
+                <h3>Your Order Has Been Successfully Received!</h3>
+                <p class="confirmation-message">Thank you for your order! A detailed confirmation will be sent to your registered email address.</p>
+                <div class="contact-info">
+                    <div class="email-info">
+                        <span class="contact-icon">📧</span>
+                        <span>Email: <strong>info@soularthub.com</strong></span>
+                    </div>
+                    <div class="phone-info">
+                        <span class="contact-icon">📱</span>
+                        <span>Direct Contact: <strong>+20 128 354 8248</strong></span>
+                    </div>
+                </div>
+             
+                <p class="thank-you-message">🎨 Thank you for choosing Soul Art Hub - We wish you an amazing creative journey! 🎨</p>
+            <!-- What Happens Next Section -->
+            <div class="next-steps-section">
+                <h3>What Happens Next?</h3>
+                <div class="steps-grid">
+                    <div class="step-item">
+                        <div class="step-number">1</div>
+                        <h4>WhatsApp Confirmation</h4>
+                        <p>Our team will contact you via WhatsApp to confirm your order details and discuss payment options.</p>
+                    </div>
+                    <div class="step-item">
+                        <div class="step-number">2</div>
+                        <h4>Payment Processing</h4>
+                        <p>Once confirmed, you can choose your preferred payment method (Cash on Delivery, Bank Transfer, etc.).</p>
+                    </div>
+                    <div class="step-item">
+                        <div class="step-number">3</div>
+                        <h4>Order Preparation</h4>
+                        <p>We'll carefully prepare your art supplies and arrange for delivery to your address.</p>
+                    </div>
+                    <div class="step-item">
+                        <div class="step-number">4</div>
+                        <h4>Delivery</h4>
+                        <p>Your order will be delivered to your doorstep within 2-5 business days.</p>
+                    </div>
+                </div>
+            </div>
+            </div>
+            
+        </div>
+    </section>
+    <script src="js/image-optimization.js"></script>
+    <script src="js/script.js"></script>
+    <script src="js/cart-common.js"></script>
+    <script src="js/products-image-loader.js"></script>
+    <script src="js/confirmation-script.js"></script>
+    <script src="js/forms-handler.js"></script>
+    <script src="js/footer-loader.js"></script>
+    
+<!-- Footer Section -->
+<div id="footer-placeholder"></div>
+</body>
+</html>
